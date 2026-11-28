@@ -1,0 +1,92 @@
+RunesReforged Agent - Source-Available, View-Only License
+=========================================================
+
+Copyright (c) 2026 quqi. All rights reserved.
+
+1. PURPOSE OF PUBLICATION
+   The source code of this agent is published solely so that players, server
+   operators and platform reviewers can READ and AUDIT what the agent does.
+   It is NOT open source software. Publication grants no license other than
+   the limited permissions in section 2.
+
+2. WHAT YOU MAY DO
+   (a) Read and inspect the source code.
+   (b) Build it locally, for the sole purpose of verifying that the officially
+       distributed binary corresponds to this source. A binary built this way
+       may be run on your own machine for that verification only.
+   (c) Use the officially distributed agent jar, unmodified, together with the
+       RunesReforged mod for your own personal play or your own server.
+
+3. WHAT YOU MAY NOT DO
+   Without prior written permission from the author, you may not:
+   (a) copy, reproduce, or paste any part of this source code, its structure,
+       its bytecode templates, or its design into any other project;
+   (b) modify it, adapt it, translate it, or create derivative works;
+   (c) reuse its approach as a template for your own agent, mod, or tool in a
+       way that reproduces its expression (clean-room independent work based
+       on public documentation is not restricted by this license);
+   (d) redistribute, mirror, re-upload, repackage or sell the source or the
+       jar, in whole or in part, including inside modpacks, launchers or
+       download sites;
+   (e) remove or alter this license, copyright notices, or the third-party
+       notices;
+   (f) present this work, or any part of it, as your own.
+
+4. THIRD-PARTY COMPONENTS
+   The agent jar bundles the ASM bytecode library, which is licensed to you
+   under its own BSD-3-Clause license. See THIRD_PARTY_NOTICES.txt. Nothing in
+   this license restricts rights you hold under that license for ASM itself.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR
+   IS NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE. It rewrites game
+   bytecode at load time; use it only if you understand and accept that.
+
+6. TERMINATION
+   Any breach of section 3 ends all permissions granted here immediately.
+
+7. NOT AFFILIATED
+   RunesReforged is an unofficial, non-commercial fan work. It is not endorsed
+   by Riot Games. Minecraft is a trademark of Mojang AB; this project is not
+   affiliated with Mojang or Microsoft.
+
+
+RunesReforged Agent - 仅供查阅许可（Source-Available, View-Only）
+=================================================================
+
+版权所有 (c) 2026 quqi，保留所有权利。
+
+1. 公开目的
+   本 Agent 的源码公开，仅为让玩家、服主与平台审核人员能够【阅读、审查】它做了什么。
+   它【不是】开源软件。除第 2 条的有限许可外，公开源码不授予任何其他许可。
+
+2. 你可以做什么
+   (a) 阅读、检查源码。
+   (b) 在本机自行构建，仅用于核对官方发布的二进制与本源码一致；以此方式构建的产物只可在你自己的
+       机器上为核对目的运行。
+   (c) 将官方发布的 Agent jar 原样（不修改）与 RunesReforged 模组配合，用于你个人游玩或你自己的服务器。
+
+3. 你不可以做什么
+   未经作者事先书面许可，你不得：
+   (a) 复制、转载或粘贴本源码的任何部分、结构、字节码模板或设计到其他任何项目中；
+   (b) 修改、改编、翻译，或制作衍生作品；
+   (c) 以复现其表达方式的做法，把它的实现思路当作模板用于你自己的 Agent、模组或工具
+       （基于公开资料独立完成的洁净室式创作不受本许可限制）；
+   (d) 转发、镜像、重新上传、重新打包或出售源码或 jar 的全部或部分，包括放入整合包、启动器或下载站；
+   (e) 删除或更改本许可、版权声明或第三方声明；
+   (f) 将本作品或其任何部分冒充为你自己的作品。
+
+4. 第三方组件
+   本 Agent jar 内含 ASM 字节码库，其按自身的 BSD-3-Clause 协议授权给你，详见 THIRD_PARTY_NOTICES.txt。
+   本许可不限制你就 ASM 本身所享有的权利。
+
+5. 免责声明
+   软件按“原样”提供，不附带任何形式的担保。作者不对使用它造成的任何损失负责。它会在加载时改写游戏字节码，
+   请在理解并接受这一点后再使用。
+
+6. 终止
+   任何违反第 3 条的行为都会使此处授予的全部许可立即终止。
+
+7. 声明
+   RunesReforged 是非官方、非商业的同人作品，未获得 Riot Games 认可或背书。Minecraft 为 Mojang AB 商标，
+   本项目与 Mojang 及微软无关联。
